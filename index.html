@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Attendance App</title>
+
+<style>
+body { font-family: Arial; background:#eef2f3; display:flex; justify-content:center; padding:20px;}
+.card { background:white; padding:20px; border-radius:10px; width:320px;}
+label { display:block; margin-top:8px; font-weight:bold;}
+input { width:100%; padding:6px; margin-top:3px;}
+button { margin-top:15px; width:100%; padding:10px; background:#34a853; color:white; border:none;}
+</style>
+</head>
+
+<body>
+<div class="card">
+<h2>Attendance</h2>
+
+<label>Date</label>
+<input type="date" id="date">
+
+<label>Teacher Name</label>
+<input type="text" id="teacher">
+
+<label>Class</label>
+<input type="text" id="class">
+
+<label>Division</label>
+<input type="text" id="division">
+
+<label>Boys Present</label>
+<input type="number" id="boys">
+
+<label>Girls Present</label>
+<input type="number" id="girls">
+
+<button onclick="submitAttendance()">SUBMIT</button>
+</div>
+
+<script>
+function submitAttendance() {
+  let msg =
+    "Date: " + document.getElementById("date").value + "\n" +
+    "Teacher: " + document.getElementById("teacher").value + "\n" +
+    "Class: " + document.getElementById("class").value + "\n" +
+    "Division: " + document.getElementById("division").value + "\n" +
+    "Boys: " + document.getElementById("boys").value + "\n" +
+    "Girls: " + document.getElementById("girls").value;
+
+  alert("Attendance Captured:\n\n" + msg);
+}
+</script>
+
+</body>
+</html>
